@@ -1,5 +1,5 @@
 {
- "totalSec": 52.63,
+ "totalSec": 48.22,
  "theme": "ember_ascent",
  "music": "music_hype.mp3",
  "sfx": "whoosh.mp3",
@@ -21,92 +21,92 @@
    "statLabel": "FIRST SPARK",
    "photo_query": "rocket launch fire night",
    "start": 0.104,
-   "dur": 5.035,
+   "dur": 4.746,
    "words": [
     {
      "text": "Forget",
      "start": 0.104,
-     "end": 0.301
+     "end": 0.324
     },
     {
      "text": "the",
-     "start": 0.312,
-     "end": 0.37
+     "start": 0.336,
+     "end": 0.405
     },
     {
      "text": "rockets",
-     "start": 0.382,
-     "end": 0.995
+     "start": 0.417,
+     "end": 0.926
     },
     {
      "text": "One",
-     "start": 1.377,
-     "end": 1.597
+     "start": 1.319,
+     "end": 1.481
     },
     {
      "text": "tiny",
-     "start": 1.597,
-     "end": 1.91
+     "start": 1.493,
+     "end": 1.806
     },
     {
      "text": "flame",
-     "start": 1.91,
-     "end": 2.396
+     "start": 1.817,
+     "end": 2.222
     },
     {
      "text": "is",
-     "start": 2.627,
-     "end": 2.708
+     "start": 2.373,
+     "end": 2.454
     },
     {
      "text": "the",
-     "start": 2.708,
-     "end": 2.789
+     "start": 2.465,
+     "end": 2.546
     },
     {
      "text": "reason",
-     "start": 2.789,
-     "end": 3.194
+     "start": 2.558,
+     "end": 2.894
     },
     {
      "text": "you",
-     "start": 3.357,
-     "end": 3.449
+     "start": 2.905,
+     "end": 2.998
     },
     {
      "text": "can",
-     "start": 3.461,
-     "end": 3.576
+     "start": 3.009,
+     "end": 3.148
     },
     {
      "text": "look",
-     "start": 3.588,
-     "end": 3.75
+     "start": 3.16,
+     "end": 3.356
     },
     {
      "text": "up",
-     "start": 3.762,
-     "end": 3.9
+     "start": 3.368,
+     "end": 3.53
     },
     {
      "text": "at",
-     "start": 3.912,
-     "end": 3.958
+     "start": 3.6,
+     "end": 3.669
     },
     {
      "text": "the",
-     "start": 3.97,
-     "end": 4.028
+     "start": 3.681,
+     "end": 3.75
     },
     {
      "text": "stars",
-     "start": 4.039,
-     "end": 4.375
+     "start": 3.762,
+     "end": 4.086
     },
     {
      "text": "tonight",
-     "start": 4.375,
-     "end": 4.757
+     "start": 4.097,
+     "end": 4.468
     }
    ],
    "photo": "assets/rocket_fire/photo0_0.jpg",
@@ -115,20 +115,20 @@
     "assets/rocket_fire/photo0_1.jpg",
     "assets/rocket_fire/photo0_2.jpg"
    ],
-   "dateSec": 0.301,
-   "statSec": 1.91,
+   "dateSec": 0.324,
+   "statSec": 1.817,
    "photoCues": [
     {
      "from": 0.104,
-     "to": 1.91
+     "to": 1.806
     },
     {
-     "from": 1.91,
-     "to": 3.576
+     "from": 1.817,
+     "to": 3.148
     },
     {
-     "from": 3.588,
-     "to": 5.139
+     "from": 3.16,
+     "to": 4.85
     }
    ]
   },
@@ -140,93 +140,93 @@
    "stat": "1",
    "statLabel": "HUMAN IN ORBIT",
    "photo_query": "spacecraft orbit earth",
-   "start": 5.139,
-   "dur": 7.454,
+   "start": 4.85,
+   "dur": 6.828,
    "words": [
     {
      "text": "1961",
-     "start": 5.139,
-     "end": 6.146
+     "start": 4.85,
+     "end": 5.822
     },
     {
      "text": "Then",
-     "start": 6.678,
-     "end": 6.956
+     "start": 6.169,
+     "end": 6.389
     },
     {
      "text": "came",
-     "start": 6.968,
-     "end": 7.164
+     "start": 6.4,
+     "end": 6.609
     },
     {
      "text": "the",
-     "start": 7.164,
-     "end": 7.234
+     "start": 6.62,
+     "end": 6.69
     },
     {
      "text": "first",
-     "start": 7.234,
-     "end": 7.627
+     "start": 6.701,
+     "end": 7.049
     },
     {
      "text": "human",
-     "start": 7.639,
-     "end": 7.94
+     "start": 7.06,
+     "end": 7.373
     },
     {
      "text": "Gagarin",
-     "start": 8.322,
-     "end": 8.796
+     "start": 7.755,
+     "end": 8.183
     },
     {
      "text": "squeezed",
-     "start": 8.796,
-     "end": 9.398
+     "start": 8.194,
+     "end": 8.692
     },
     {
      "text": "into",
-     "start": 9.398,
-     "end": 9.583
+     "start": 8.704,
+     "end": 8.924
     },
     {
      "text": "a",
-     "start": 9.583,
-     "end": 9.618
+     "start": 8.935,
+     "end": 8.981
     },
     {
      "text": "metal",
-     "start": 9.618,
-     "end": 9.954
+     "start": 8.993,
+     "end": 9.306
     },
     {
      "text": "ball",
-     "start": 9.954,
-     "end": 10.336
+     "start": 9.317,
+     "end": 9.711
     },
     {
      "text": "and",
-     "start": 10.579,
-     "end": 10.706
+     "start": 9.896,
+     "end": 10.0
     },
     {
      "text": "vanished",
-     "start": 10.718,
-     "end": 11.273
+     "start": 10.012,
+     "end": 10.486
     },
     {
      "text": "above",
-     "start": 11.343,
-     "end": 11.69
+     "start": 10.498,
+     "end": 10.775
     },
     {
      "text": "the",
-     "start": 11.69,
-     "end": 11.736
+     "start": 10.787,
+     "end": 10.845
     },
     {
      "text": "sky",
-     "start": 11.748,
-     "end": 12.234
+     "start": 10.857,
+     "end": 11.296
     }
    ],
    "photo": "assets/rocket_fire/photo1_0.jpg",
@@ -235,20 +235,20 @@
     "assets/rocket_fire/photo1_1.jpg",
     "assets/rocket_fire/photo1_2.jpg"
    ],
-   "dateSec": 6.146,
-   "statSec": 7.234,
+   "dateSec": 5.822,
+   "statSec": 6.701,
    "photoCues": [
     {
-     "from": 5.139,
-     "to": 7.627
+     "from": 4.85,
+     "to": 7.049
     },
     {
-     "from": 7.639,
-     "to": 9.954
+     "from": 7.06,
+     "to": 9.306
     },
     {
-     "from": 9.954,
-     "to": 12.593
+     "from": 9.317,
+     "to": 11.678
     }
    ]
   },
@@ -260,88 +260,88 @@
    "stat": "3",
    "statLabel": "ASTRONAUTS",
    "photo_query": "apollo moon landing",
-   "start": 12.593,
-   "dur": 6.886,
+   "start": 11.678,
+   "dur": 6.32,
    "words": [
     {
      "text": "1969",
-     "start": 12.593,
-     "end": 13.6
+     "start": 11.678,
+     "end": 12.72
     },
     {
      "text": "Eight",
-     "start": 14.132,
-     "end": 14.271
+     "start": 13.183,
+     "end": 13.333
     },
     {
      "text": "years",
-     "start": 14.282,
-     "end": 14.549
+     "start": 13.345,
+     "end": 13.588
     },
     {
      "text": "later",
-     "start": 14.549,
-     "end": 14.942
+     "start": 13.6,
+     "end": 13.947
     },
     {
      "text": "three",
-     "start": 15.15,
-     "end": 15.544
+     "start": 14.155,
+     "end": 14.421
     },
     {
      "text": "astronauts",
-     "start": 15.637,
-     "end": 16.377
+     "start": 14.433,
+     "end": 15.116
     },
     {
      "text": "aimed",
-     "start": 16.493,
-     "end": 16.725
+     "start": 15.208,
+     "end": 15.405
     },
     {
      "text": "for",
-     "start": 16.736,
-     "end": 16.829
+     "start": 15.417,
+     "end": 15.521
     },
     {
      "text": "the",
-     "start": 16.829,
-     "end": 16.875
+     "start": 15.532,
+     "end": 15.59
     },
     {
      "text": "Moon",
-     "start": 16.887,
-     "end": 17.187
+     "start": 15.602,
+     "end": 15.903
     },
     {
      "text": "Half",
-     "start": 17.569,
-     "end": 17.743
+     "start": 16.285,
+     "end": 16.435
     },
     {
      "text": "the",
-     "start": 17.743,
-     "end": 17.824
+     "start": 16.447,
+     "end": 16.528
     },
     {
      "text": "planet",
-     "start": 17.836,
-     "end": 18.206
+     "start": 16.539,
+     "end": 16.887
     },
     {
      "text": "held",
-     "start": 18.218,
-     "end": 18.403
+     "start": 16.898,
+     "end": 17.072
     },
     {
      "text": "its",
-     "start": 18.414,
-     "end": 18.495
+     "start": 17.083,
+     "end": 17.199
     },
     {
      "text": "breath",
-     "start": 18.507,
-     "end": 19.109
+     "start": 17.211,
+     "end": 17.616
     }
    ],
    "photo": "assets/rocket_fire/photo2_0.jpg",
@@ -350,20 +350,20 @@
     "assets/rocket_fire/photo2_1.jpg",
     "assets/rocket_fire/photo2_2.jpg"
    ],
-   "dateSec": 13.6,
-   "statSec": 15.15,
+   "dateSec": 12.72,
+   "statSec": 14.155,
    "photoCues": [
     {
-     "from": 12.593,
-     "to": 15.544
+     "from": 11.678,
+     "to": 14.421
     },
     {
-     "from": 15.637,
-     "to": 17.187
+     "from": 14.433,
+     "to": 15.903
     },
     {
-     "from": 17.569,
-     "to": 19.479
+     "from": 16.285,
+     "to": 17.998
     }
    ]
   },
@@ -375,88 +375,88 @@
    "stat": "2 MIN",
    "statLabel": "BOOSTER BURN",
    "photo_query": "space shuttle booster launch",
-   "start": 19.479,
-   "dur": 6.343,
+   "start": 17.998,
+   "dur": 5.984,
    "words": [
     {
      "text": "1981",
-     "start": 19.479,
-     "end": 20.336
+     "start": 17.998,
+     "end": 18.843
     },
     {
      "text": "But",
-     "start": 20.799,
-     "end": 20.926
+     "start": 19.132,
+     "end": 19.259
     },
     {
      "text": "those",
-     "start": 20.926,
-     "end": 21.134
+     "start": 19.271,
+     "end": 19.479
     },
     {
      "text": "rockets",
-     "start": 21.134,
-     "end": 21.481
+     "start": 19.491,
+     "end": 19.861
     },
     {
      "text": "burned",
-     "start": 21.482,
-     "end": 21.713
+     "start": 19.873,
+     "end": 20.139
     },
     {
      "text": "away",
-     "start": 21.713,
-     "end": 22.106
+     "start": 20.15,
+     "end": 20.521
     },
     {
      "text": "and",
-     "start": 22.107,
-     "end": 22.188
+     "start": 20.532,
+     "end": 20.613
     },
     {
      "text": "died",
-     "start": 22.199,
-     "end": 22.674
+     "start": 20.625,
+     "end": 21.03
     },
     {
      "text": "So",
-     "start": 23.044,
-     "end": 23.183
+     "start": 21.424,
+     "end": 21.597
     },
     {
      "text": "engineers",
-     "start": 23.183,
-     "end": 23.681
+     "start": 21.609,
+     "end": 22.037
     },
     {
      "text": "built",
-     "start": 23.692,
-     "end": 23.947
+     "start": 22.049,
+     "end": 22.269
     },
     {
      "text": "one",
-     "start": 23.947,
-     "end": 24.282
+     "start": 22.28,
+     "end": 22.593
     },
     {
      "text": "that",
-     "start": 24.491,
-     "end": 24.583
+     "start": 22.72,
+     "end": 22.824
     },
     {
      "text": "could",
-     "start": 24.583,
-     "end": 24.687
+     "start": 22.836,
+     "end": 22.94
     },
     {
      "text": "fly",
-     "start": 24.699,
-     "end": 24.977
+     "start": 22.951,
+     "end": 23.183
     },
     {
      "text": "back",
-     "start": 24.977,
-     "end": 25.451
+     "start": 23.194,
+     "end": 23.588
     }
    ],
    "photo": "assets/rocket_fire/photo3_0.jpg",
@@ -465,20 +465,20 @@
     "assets/rocket_fire/photo3_1.jpg",
     "assets/rocket_fire/photo3_2.jpg"
    ],
-   "dateSec": 20.336,
-   "statSec": 21.482,
+   "dateSec": 18.843,
+   "statSec": 19.873,
    "photoCues": [
     {
-     "from": 19.479,
-     "to": 21.713
+     "from": 17.998,
+     "to": 20.139
     },
     {
-     "from": 21.713,
-     "to": 23.681
+     "from": 20.15,
+     "to": 22.037
     },
     {
-     "from": 23.692,
-     "to": 25.822
+     "from": 22.049,
+     "to": 23.982
     }
    ]
   },
@@ -491,83 +491,83 @@
    "statLabel": "FIRST PRIVATE",
    "mood": "shock",
    "photo_query": "falcon 9 rocket launch",
-   "start": 25.822,
-   "dur": 6.794,
+   "start": 23.982,
+   "dur": 6.226,
    "words": [
     {
      "text": "2008",
-     "start": 25.822,
-     "end": 26.655
+     "start": 23.982,
+     "end": 24.757
     },
     {
      "text": "Then",
-     "start": 27.164,
-     "end": 27.257
+     "start": 25.069,
+     "end": 25.162
     },
     {
      "text": "a",
-     "start": 27.257,
-     "end": 27.303
+     "start": 25.174,
+     "end": 25.22
     },
     {
      "text": "company",
-     "start": 27.303,
-     "end": 27.616
+     "start": 25.232,
+     "end": 25.59
     },
     {
      "text": "nobody",
-     "start": 27.616,
-     "end": 28.021
+     "start": 25.602,
+     "end": 26.007
     },
     {
      "text": "believed",
-     "start": 28.021,
-     "end": 28.553
+     "start": 26.018,
+     "end": 26.493
     },
     {
      "text": "in",
-     "start": 28.565,
-     "end": 28.681
+     "start": 26.505,
+     "end": 26.609
     },
     {
      "text": "did",
-     "start": 28.692,
-     "end": 28.877
+     "start": 26.62,
+     "end": 26.771
     },
     {
      "text": "the",
-     "start": 28.877,
-     "end": 28.924
+     "start": 26.782,
+     "end": 26.84
     },
     {
      "text": "impossible",
-     "start": 28.924,
-     "end": 29.722
+     "start": 26.852,
+     "end": 27.523
     },
     {
      "text": "Private",
-     "start": 30.093,
-     "end": 30.428
+     "start": 27.917,
+     "end": 28.229
     },
     {
      "text": "metal",
-     "start": 30.428,
-     "end": 30.799
+     "start": 28.241,
+     "end": 28.53
     },
     {
      "text": "finally",
-     "start": 30.81,
-     "end": 31.308
+     "start": 28.542,
+     "end": 28.993
     },
     {
      "text": "reached",
-     "start": 31.308,
-     "end": 31.794
+     "start": 29.005,
+     "end": 29.329
     },
     {
      "text": "orbit",
-     "start": 31.863,
-     "end": 32.245
+     "start": 29.444,
+     "end": 29.815
     }
    ],
    "photo": "assets/rocket_fire/photo4_0.jpg",
@@ -576,20 +576,20 @@
     "assets/rocket_fire/photo4_1.jpg",
     "assets/rocket_fire/photo4_2.jpg"
    ],
-   "dateSec": 26.655,
-   "statSec": 31.308,
+   "dateSec": 24.757,
+   "statSec": 29.005,
    "photoCues": [
     {
-     "from": 25.822,
-     "to": 28.021
+     "from": 23.982,
+     "to": 26.007
     },
     {
-     "from": 28.021,
-     "to": 29.722
+     "from": 26.018,
+     "to": 27.523
     },
     {
-     "from": 30.093,
-     "to": 32.616
+     "from": 27.917,
+     "to": 30.208
     }
    ]
   },
@@ -597,98 +597,98 @@
    "year": "2015",
    "title": "Perfect Landing",
    "device": "topdown",
-   "text": "2015. And then the impossible happened twice. A booster fell from the sky and stood back up.",
+   "text": "2015. And then the impossible happened twice. A booster fell from the sky and stood tall again.",
    "stat": "2015",
    "statLabel": "FIRST LANDING",
    "mood": "shock",
    "photo_query": "rocket booster landing",
-   "start": 32.616,
-   "dur": 6.933,
+   "start": 30.208,
+   "dur": 6.343,
    "words": [
     {
      "text": "2015",
-     "start": 32.616,
-     "end": 33.657
+     "start": 30.208,
+     "end": 31.192
     },
     {
      "text": "And",
-     "start": 34.097,
-     "end": 34.225
+     "start": 31.562,
+     "end": 31.62
     },
     {
      "text": "then",
-     "start": 34.225,
-     "end": 34.41
+     "start": 31.632,
+     "end": 31.771
     },
     {
      "text": "the",
-     "start": 34.41,
-     "end": 34.456
+     "start": 31.782,
+     "end": 31.84
     },
     {
      "text": "impossible",
-     "start": 34.456,
-     "end": 35.116
+     "start": 31.852,
+     "end": 32.5
     },
     {
      "text": "happened",
-     "start": 35.127,
-     "end": 35.428
+     "start": 32.512,
+     "end": 32.812
     },
     {
      "text": "twice",
-     "start": 35.428,
-     "end": 36.1
+     "start": 32.824,
+     "end": 33.333
     },
     {
      "text": "A",
-     "start": 36.47,
-     "end": 36.528
+     "start": 33.715,
+     "end": 33.785
     },
     {
      "text": "booster",
-     "start": 36.528,
-     "end": 36.898
+     "start": 33.796,
+     "end": 34.178
     },
     {
      "text": "fell",
-     "start": 36.898,
-     "end": 37.153
+     "start": 34.19,
+     "end": 34.421
     },
     {
      "text": "from",
-     "start": 37.153,
-     "end": 37.257
+     "start": 34.433,
+     "end": 34.56
     },
     {
      "text": "the",
-     "start": 37.269,
-     "end": 37.326
+     "start": 34.572,
+     "end": 34.63
     },
     {
      "text": "sky",
-     "start": 37.326,
-     "end": 37.859
+     "start": 34.641,
+     "end": 35.093
     },
     {
      "text": "and",
-     "start": 38.009,
-     "end": 38.206
+     "start": 35.208,
+     "end": 35.336
     },
     {
      "text": "stood",
-     "start": 38.414,
-     "end": 38.704
+     "start": 35.347,
+     "end": 35.613
     },
     {
-     "text": "back",
-     "start": 38.704,
-     "end": 38.958
+     "text": "tall",
+     "start": 35.625,
+     "end": 35.845
     },
     {
-     "text": "up",
-     "start": 38.97,
-     "end": 39.178
+     "text": "again",
+     "start": 35.856,
+     "end": 36.157
     }
    ],
    "photo": "assets/rocket_fire/photo5_0.jpg",
@@ -697,20 +697,20 @@
     "assets/rocket_fire/photo5_1.jpg",
     "assets/rocket_fire/photo5_2.jpg"
    ],
-   "dateSec": 33.657,
-   "statSec": 38.414,
+   "dateSec": 31.192,
+   "statSec": 35.347,
    "photoCues": [
     {
-     "from": 32.616,
-     "to": 35.116
+     "from": 30.208,
+     "to": 32.5
     },
     {
-     "from": 35.127,
-     "to": 37.257
+     "from": 32.512,
+     "to": 34.56
     },
     {
-     "from": 37.269,
-     "to": 39.549
+     "from": 34.572,
+     "to": 36.551
     }
    ]
   },
@@ -722,83 +722,83 @@
    "stat": "TALLEST",
    "statLabel": "EVER BUILT",
    "photo_query": "starship rocket launch",
-   "start": 39.549,
-   "dur": 7.106,
+   "start": 36.551,
+   "dur": 6.609,
    "words": [
     {
      "text": "2022",
-     "start": 39.549,
-     "end": 40.336
+     "start": 36.551,
+     "end": 37.269
     },
     {
      "text": "Now",
-     "start": 40.822,
-     "end": 41.007
+     "start": 37.674,
+     "end": 37.812
     },
     {
      "text": "the",
-     "start": 41.007,
-     "end": 41.1
+     "start": 37.824,
+     "end": 37.917
     },
     {
      "text": "tallest",
-     "start": 41.1,
-     "end": 41.539
+     "start": 37.928,
+     "end": 38.356
     },
     {
      "text": "machine",
-     "start": 41.551,
-     "end": 42.037
+     "start": 38.368,
+     "end": 38.796
     },
     {
      "text": "ever",
-     "start": 42.222,
-     "end": 42.465
+     "start": 38.912,
+     "end": 39.155
     },
     {
      "text": "built",
-     "start": 42.465,
-     "end": 42.685
+     "start": 39.167,
+     "end": 39.375
     },
     {
      "text": "screams",
-     "start": 42.685,
-     "end": 43.368
+     "start": 39.387,
+     "end": 39.954
     },
     {
      "text": "toward",
-     "start": 43.38,
-     "end": 43.646
+     "start": 39.965,
+     "end": 40.208
     },
     {
      "text": "the",
-     "start": 43.646,
-     "end": 43.704
+     "start": 40.22,
+     "end": 40.278
     },
     {
      "text": "stars",
-     "start": 43.704,
-     "end": 44.271
+     "start": 40.289,
+     "end": 40.833
     },
     {
      "text": "chasing",
-     "start": 44.502,
-     "end": 44.907
+     "start": 41.065,
+     "end": 41.528
     },
     {
      "text": "a",
-     "start": 44.907,
-     "end": 44.965
+     "start": 41.62,
+     "end": 41.655
     },
     {
      "text": "record",
-     "start": 44.965,
-     "end": 45.44
+     "start": 41.667,
+     "end": 42.049
     },
     {
      "text": "untouched",
-     "start": 45.544,
-     "end": 46.262
+     "start": 42.13,
+     "end": 42.743
     }
    ],
    "photo": "assets/rocket_fire/photo6_0.jpg",
@@ -806,16 +806,16 @@
     "assets/rocket_fire/photo6_0.jpg",
     "assets/rocket_fire/photo6_1.jpg"
    ],
-   "dateSec": 40.336,
-   "statSec": 41.1,
+   "dateSec": 37.269,
+   "statSec": 37.928,
    "photoCues": [
     {
-     "from": 39.549,
-     "to": 42.685
+     "from": 36.551,
+     "to": 39.375
     },
     {
-     "from": 42.685,
-     "to": 46.655
+     "from": 39.387,
+     "to": 43.16
     }
    ]
   },
@@ -823,92 +823,97 @@
    "year": "NEXT",
    "title": "What's Next?",
    "device": "online",
-   "text": "From one fragile spark to machines that fly themselves home. Which launch will you be watching?",
+   "text": "From one fragile spark to machines that fly themselves home. Which launch will you be watching next?",
    "stat": "NEXT",
    "statLabel": "YOUR LAUNCH",
    "photo_query": "starfield deep space",
-   "start": 46.655,
-   "dur": 5.977,
+   "start": 43.16,
+   "dur": 5.056,
    "words": [
     {
      "text": "From",
-     "start": 46.655,
-     "end": 46.817
+     "start": 43.16,
+     "end": 43.31
     },
     {
      "text": "one",
-     "start": 46.829,
-     "end": 47.06
+     "start": 43.322,
+     "end": 43.507
     },
     {
      "text": "fragile",
-     "start": 47.072,
-     "end": 47.616
+     "start": 43.519,
+     "end": 43.935
     },
     {
      "text": "spark",
-     "start": 47.812,
-     "end": 48.299
+     "start": 43.947,
+     "end": 44.306
     },
     {
      "text": "to",
-     "start": 48.449,
-     "end": 48.553
+     "start": 44.317,
+     "end": 44.41
     },
     {
      "text": "machines",
-     "start": 48.553,
-     "end": 49.225
+     "start": 44.421,
+     "end": 44.873
     },
     {
      "text": "that",
-     "start": 49.525,
-     "end": 49.653
+     "start": 44.884,
+     "end": 45.012
     },
     {
      "text": "fly",
-     "start": 49.664,
-     "end": 50.093
+     "start": 45.023,
+     "end": 45.301
     },
     {
      "text": "themselves",
-     "start": 50.093,
-     "end": 50.521
+     "start": 45.312,
+     "end": 45.741
     },
     {
      "text": "home",
-     "start": 50.532,
-     "end": 50.868
+     "start": 45.752,
+     "end": 46.042
     },
     {
      "text": "Which",
-     "start": 51.238,
-     "end": 51.366
+     "start": 46.435,
+     "end": 46.574
     },
     {
      "text": "launch",
-     "start": 51.366,
-     "end": 51.597
+     "start": 46.586,
+     "end": 46.817
     },
     {
      "text": "will",
-     "start": 51.597,
-     "end": 51.678
+     "start": 46.829,
+     "end": 46.91
     },
     {
      "text": "you",
-     "start": 51.678,
-     "end": 51.736
+     "start": 46.921,
+     "end": 47.002
     },
     {
      "text": "be",
-     "start": 51.748,
-     "end": 51.84
+     "start": 47.014,
+     "end": 47.106
     },
     {
      "text": "watching",
-     "start": 51.852,
-     "end": 52.292
+     "start": 47.118,
+     "end": 47.465
+    },
+    {
+     "text": "next",
+     "start": 47.477,
+     "end": 47.87
     }
    ],
    "photo": "assets/rocket_fire/photo7_0.jpg",
@@ -917,20 +922,20 @@
     "assets/rocket_fire/photo7_1.jpg",
     "assets/rocket_fire/photo7_2.jpg"
    ],
-   "dateSec": 46.817,
-   "statSec": 51.852,
+   "dateSec": 43.31,
+   "statSec": 47.118,
    "photoCues": [
     {
-     "from": 46.655,
-     "to": 48.553
+     "from": 43.16,
+     "to": 44.41
     },
     {
-     "from": 48.553,
-     "to": 50.868
+     "from": 44.421,
+     "to": 46.574
     },
     {
-     "from": 51.238,
-     "to": 52.632
+     "from": 46.586,
+     "to": 48.216
     }
    ]
   }

@@ -1,0 +1,30 @@
+HOW TO USE
+1. Put AGENTS.md and opencode.json in your project folder (next to package.json).
+2. Open Command Prompt:   cd /d D:\my-shorts-studio      then   opencode
+3. Type /models and pick a model. For free use, pick one marked free. Bigger models follow rules better.
+4. Paste the prompts below. When it asks permission to run a command, read it and approve only the commands listed in AGENTS.md.
+5. Start a new session with /new before each new video.
+(Free models may keep what you send. Never paste passwords or keys.)
+
+------------- PROMPT 1: first check (once) -------------
+Read AGENTS.md. Do not change anything. Check that these exist and answer in one short line, listing anything missing:
+package.json, src\Root.tsx, src\Story.tsx, src\Captions.tsx, src\Scene3D.tsx, src\GtaScenes.tsx, tools\build_story.py,
+tools\make_audio.py, tools\fetch_assets.py, tools\script_gta.json. Do not run any command except dir.
+
+------------- PROMPT 2: new story video -------------
+/new
+Follow Workflow A in AGENTS.md. Topic: [YOUR TOPIC]. File name: tools\script_[topic].json.
+Use the recent facts you know only if you are sure; otherwise leave them out and tell me which facts I should verify.
+Stop at step 5.
+
+------------- PROMPT 3: change one thing -------------
+In tools\script_[topic].json change only scene [NUMBER]: [WHAT TO CHANGE]. Do not touch other scenes.
+Then run step 3 of Workflow A only and report "Total seconds".
+
+------------- PROMPT 4: my own clip -------------
+/new
+Follow Workflow B in AGENTS.md. Language: [English or Hindi]. Stop at step 5.
+
+------------- PROMPT 5: when something fails -------------
+Run only this one command and show me the exact output, nothing else: [PASTE THE COMMAND]
+Do not try to fix it. Do not run any other command.
