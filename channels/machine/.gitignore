@@ -1,0 +1,12 @@
+node_modules/
+out/
+.remotion/
+*.log
+
+# Episode 3 reference pack: keep the docs and compare tool, not the 16 MB of media.
+ref/reference.mp4
+ref/frames/
+
+# Old hand-off folders (screens and source dumps), never committed.
+new files/
+claude files 2/
