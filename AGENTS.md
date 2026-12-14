@@ -75,3 +75,6 @@ A script file is JSON. Format:
 ## Changing an existing video
 Edit only the script json (text, device, year, title, stat). Then repeat steps 3 to 5 of Workflow A.
 Do not rewrite whole files for small changes. Change only the lines I ask about.
+
+## Channels
+- `channels\machine\` — **Inside The Machine** (separate Remotion subproject). Read `channels\machine\AGENTS.md` and `channels\machine\BRIEF.md` before working there.
