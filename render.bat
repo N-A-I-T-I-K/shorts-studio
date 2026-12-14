@@ -13,10 +13,18 @@ if "%C%"=="2" set "COMP=Short"
 set "NAME="
 set /p NAME=File name without spaces, for example cars: 
 if "%NAME%"=="" set "NAME=video"
+echo.
+echo Draft = small and fast to check. Final = full quality.
+set "Q="
+set /p Q=Type D for draft or just press Enter for final: 
+set "EXTRA="
+if /i "%Q%"=="D" set "EXTRA=--scale=0.5 --crf=30"
+rem If the 3D scenes come out black, change angle to swangle on the next line
+set "GL=angle"
 if not exist out mkdir out
 echo.
 echo Rendering %COMP%. This can take several minutes...
-call npx remotion render %COMP% out\%NAME%.mp4
+call npx remotion render %COMP% out\%NAME%.mp4 --gl=%GL% %EXTRA%
 if errorlevel 1 (
   echo Render failed. Copy the error text above and send it to me.
   pause
