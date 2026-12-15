@@ -6,3 +6,4 @@ claude-drawing-skill: MIT License
 step 1: done
 step 2: done (OpenCode)
 step 3: done (OpenCode)
+step 4: done (OpenCode)
