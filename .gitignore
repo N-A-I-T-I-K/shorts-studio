@@ -15,3 +15,5 @@ sfx_candidates
 .claude
 public/music.mp3
 public/clip.mp4
+__pycache__/
+*.pyc
