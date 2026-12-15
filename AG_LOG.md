@@ -4,3 +4,4 @@ vox-explainer-skill: MIT License
 bang-motion: MIT License
 claude-drawing-skill: MIT License
 step 1: done
+step 2: done (OpenCode)
