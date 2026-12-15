@@ -5,7 +5,7 @@ import {SideDrill, SideDrillDefs} from './SideDrill';
 import {GearStack, GearDefs, GEAR_BASE, GEAR_SLOTS} from './PlanetaryGearbox';
 
 /**
- * Scene 3 (frames 240-359): side profile, the gearbox floating off the nose.
+ * Scene 3 (frames 232-352): side profile, the gearbox floating off the nose.
  *
  * Measured beats: one drum at 8 s (f017), slow push-in, SUN GEAR callout at
  * 8.5 s (f018), PLANETS callout at 9.5 s (f020), the three stages slide apart
@@ -13,7 +13,7 @@ import {GearStack, GearDefs, GEAR_BASE, GEAR_SLOTS} from './PlanetaryGearbox';
  * camera closes on the ring and the RING GEAR callout lands (f022-f024).
  */
 
-export const SCENE3_END = 360;
+export const SCENE3_END = 353;
 
 type Cam = {z: number; fx: number; fy: number; tx: number; ty: number};
 

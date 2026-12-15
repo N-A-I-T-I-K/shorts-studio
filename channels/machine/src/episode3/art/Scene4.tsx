@@ -5,7 +5,7 @@ import {forceAt, forceSpin} from '../chapters';
 import {BALLS_ANCHOR, BAND_INDEX, Drivetrain, DrivetrainDefs} from './Drivetrain';
 
 /**
- * Scene 4 (frames 360-479): the exploded drivetrain, 12.0-16.0 s.
+ * Scene 4 (frames 353-472): the exploded drivetrain, 12.0-16.0 s.
  *
  * Measured beats: the chapter cut at 12 s is a wide shot (f025, x2 FASTER! pill
  * still in), then the camera punches onto the bearing ball for the BALLS
@@ -15,7 +15,7 @@ import {BALLS_ANCHOR, BAND_INDEX, Drivetrain, DrivetrainDefs} from './Drivetrain
  * this scene ends at 480.
  */
 
-export const SCENE4_END = 480;
+export const SCENE4_END = 473;
 
 type Cam = {z: number; fx: number; fy: number; tx: number; ty: number};
 

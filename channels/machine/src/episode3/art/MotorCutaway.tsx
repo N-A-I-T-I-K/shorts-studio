@@ -5,7 +5,7 @@ import {FONT_SMALL, H, PAL, W} from '../../template/theme';
 import {MotorScene, WX, WY} from './motor3d/MotorScene';
 
 /**
- * Scene 2 (frames 120-239): the motor as a real 3D cutaway. The WebGL layer is
+ * Scene 2 (frames 106-231): the motor as a real 3D cutaway. The WebGL layer is
  * rendered at half resolution (360x640) and upscaled 2x with nearest-neighbour,
  * so it keeps the composition's pixel size; the SVG layer on top adds the
  * checkerboard dither, the dotted field arcs and the N/S pole discs.
@@ -13,7 +13,7 @@ import {MotorScene, WX, WY} from './motor3d/MotorScene';
  * Banners, HUD and the white cuts stay in `Drill.tsx` and are not touched here.
  */
 
-export const SCENE2_END = 240;
+export const SCENE2_END = 232;
 
 const LOW_W = 360;
 const LOW_H = 640;
@@ -26,7 +26,7 @@ const DISC_POLE: ReadonlyArray<'N' | 'S'> = ['N', 'S', 'N', 'S'];
 
 /** Ping-pong travel along the dotted arcs, toward the coils and back. */
 const discAt = (i: number, frame: number) => {
-  const t = (frame - 120) * 0.05 + i * 1.9;
+  const t = (frame - 106) * 0.05 + i * 1.9;
   const travel = (Math.sin(t) + 1) / 2;
   const radius = 234 - 80 * travel;
   const angle = DISC_BASE[i] + Math.sin(t * 0.5) * 0.3;

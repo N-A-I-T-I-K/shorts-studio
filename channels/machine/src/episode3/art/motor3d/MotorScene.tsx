@@ -6,7 +6,7 @@ import {disc, roundedBox, roundedPanel, roundedRing, tube} from './geometry';
 import {GLOW, TOON3, TOON4} from './textures';
 
 /**
- * Scene 2 (frames 120-239) as a real perspective scene: a rounded yellow
+ * Scene 2 (frames 106-231) as a real perspective scene: a rounded yellow
  * housing with a deep circular cavity, a steel lip, four rounded copper coils
  * on the stator, and the red/blue magnet bar turning on a chrome hub.
  *
@@ -235,7 +235,7 @@ const Housing: React.FC = () => {
 /** Slow perspective drift plus the t=6 s push, so depth reads every frame. */
 const CameraRig: React.FC<{frame: number}> = ({frame}) => {
   useFrame((state) => {
-    const t = frame - 120;
+    const t = frame - 106;
     const push = frame < 172 ? 0 : Math.min(1, (frame - 172) / 10);
     const x = 0.16 + Math.sin(t * 0.031) * 0.3;
     const y = 0.05 + Math.cos(t * 0.024) * 0.15;

@@ -5,7 +5,7 @@ import {Chuck, ChuckDefs, BIT_ANCHOR, JAWS_ANCHOR} from './Chuck';
 import {DrillModel, drillAnchor, drillCamAt} from './model/DrillModel';
 
 /**
- * Scene 5 (frames 480-584): the chuck, then the whole drill back together.
+ * Scene 5 (frames 473-584): the chuck, then the whole drill back together.
  *
  * Measured beats: WHAT HOLDS THE BIT? at 16 s (f033), the chuck opens at 16.5
  * (f034) for the JAWS callout, the bit is drawn out at 17 s (f035) for the BIT
