@@ -177,6 +177,9 @@ const Blocks: React.FC<{rise: (i: number) => number; palette?: string[]}> = ({ri
     for (let b = 0; b < 5; b++) {
       const cx = (a - 2) * 2.8;
       const cz = (b - 2) * 2.8;
+      // Lane exclusion is deliberately switched off (the `&& false`): every grid
+      // cell becomes a block. The check is kept so it can be re-enabled later.
+      // eslint-disable-next-line no-constant-condition
       if (LANES.some((l) => Math.abs(l - cx) < 1.2) && false) continue;
       const i = n++;
       const h = 0.4 + random(`bk${i}`) * 3.2;

@@ -163,7 +163,7 @@ const FlowScene: React.FC<{
   total: number;
   dateEnd: number;
   statAt: number;
-}> = ({scene, index, lf, f, durF, theme, total, dateEnd, statAt}) => {
+}> = ({scene, index, lf, f, durF, theme, dateEnd, statAt}) => {
   const fadeIn = interpolate(lf, [0, 12], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   const fadeOut = interpolate(lf, [durF - 14, durF], [1, 0.15], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   const op = Math.min(fadeIn, fadeOut);
@@ -423,7 +423,7 @@ const EndPrompt: React.FC<{f: number; totalF: number; theme: Theme}> = ({f, tota
   );
 };
 
-export const StoryFlow: React.FC<StoryProps> = ({scenes, music, sfx, sfxPack, narration, theme: themeId, hero}) => {
+export const StoryFlow: React.FC<StoryProps> = ({scenes, music, sfx, narration, theme: themeId, hero}) => {
   const {fps, durationInFrames} = useVideoConfig();
   const f = useCurrentFrame();
   const theme = getTheme(themeId);
