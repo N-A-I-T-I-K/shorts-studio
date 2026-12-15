@@ -5,7 +5,8 @@ import {type Part, P, R} from '../template/theme';
  * and every cut frame comes from here; scenes read it, they don't invent it.
  *
  * Frame grid: 30 fps, 840 frames. Beats land on the 2 s samples in
- * ref/WORDS_AND_TIMELINE.md, chapters on the 4 s grid.
+ * ref/WORDS_AND_TIMELINE.md; chapters land on the measured cuts (3.53, 7.73,
+ * 11.77, 15.77 s), which sit 7-14 frames before the 4 s grid, not on it.
  */
 
 export const FPS = 30;
@@ -137,16 +138,16 @@ export const BEATS: Beat[] = [
   },
   {from: 45, title: [P('TOO FAST TO SEE')], sub: null, pillFlashAt: null, glitch: 0.85, glitchFrom: 75},
   // COIL is a leader-line callout, not a sub-banner (f009/f010).
-  {from: 120, title: [P('WHAT SPINS IT?')], sub: null, badge: 1, pillFlashAt: 150},
+  {from: 106, title: [P('WHAT SPINS IT?')], sub: null, badge: 1, pillFlashAt: 150},
   {from: 180, title: [P('WHAT SPINS IT?')], sub: [P('COILS PULL A MAGNET')], badge: 1, pillFlashAt: 180},
   // SUN GEAR / PLANETS / RING GEAR are leader-line callouts, not sub-banners.
-  {from: 240, title: [P('WHY GEARS?')], sub: null, badge: 2, pillFlashAt: 240},
+  {from: 232, title: [P('WHY GEARS?')], sub: null, badge: 2, pillFlashAt: 240},
   {from: 300, title: [P('WHY GEARS?')], sub: [P('16x STRONGER')], badge: 2, pillFlashAt: 300},
   // BALLS is a leader-line callout too (f026), not a sub-banner.
-  {from: 360, title: [P('WHY THE NUMBERS?')], sub: null, badge: 3, pillFlashAt: 360},
+  {from: 353, title: [P('WHY THE NUMBERS?')], sub: null, badge: 3, pillFlashAt: 360},
   {from: 420, title: [P('WHY THE NUMBERS?')], sub: [P('TIGHTER SPRING = MORE FORCE')], badge: 3, pillFlashAt: null},
   // JAWS and BIT are leader-line callouts (f034/f035), not sub-banners.
-  {from: 480, title: [P('WHAT HOLDS THE BIT?')], sub: null, badge: 4, pillFlashAt: 480},
+  {from: 473, title: [P('WHAT HOLDS THE BIT?')], sub: null, badge: 4, pillFlashAt: 480},
   {from: 540, title: [P('ALL TOGETHER')], sub: null, pillFlashAt: 540},
   // TRIGGER, BATTERY and CHIP are leader-line callouts (f042-f044), no sub.
   {from: 600, title: [P('WHAT POWERS IT?')], sub: null, badge: 5, pillFlashAt: 600},
@@ -207,11 +208,13 @@ export const pillAt = (frame: number): {label: string; faster: boolean} => {
 };
 
 /**
- * Hard white cuts. Measured in the pack: 90, 115, 233, 353, then the end-card
- * strobe. The middle cuts sit ~5 frames before a 4 s chapter boundary, so the
- * unmeasured ones use the same pre-roll.
+ * Hard cuts. Measured in the reference: 106, 232, 353 and 473 (3.53, 7.73,
+ * 11.77, 15.77 s) — 7-14 frames before the 4 s grid, never on it, and no second
+ * cut in the first chapter (the old 115 is gone). The unmeasured later cuts keep
+ * the old 5-frame pre-roll. FLASH_FRAMES is a soft veil, not a white frame: the
+ * reference peaks at 139/255 whole-frame luma (see Drill.tsx).
  */
-export const FLASHES: readonly number[] = [90, 115, 233, 353, 475, 535, 595, 715];
+export const FLASHES: readonly number[] = [106, 232, 353, 473, 535, 595, 715];
 export const FLASH_FRAMES = 4;
 
 /**

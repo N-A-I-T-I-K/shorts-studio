@@ -83,7 +83,9 @@ export const Drill: React.FC = () => {
         spinZero={frame >= 762 && frame < SCENE7_END}
       />
 
-      {flashing ? <AbsoluteFill style={{background: PAL.white}} /> : null}
+      {/* Reference flash is a glow inside the artwork: max 139/255 whole-frame
+          luma, never a white frame. A 0.45 veil over the art lands there. */}
+      {flashing ? <AbsoluteFill style={{background: PAL.white, opacity: 0.45}} /> : null}
     </AbsoluteFill>
   );
 };
